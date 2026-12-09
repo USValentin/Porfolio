@@ -22,4 +22,4 @@ Puis ouvrir http://localhost:3000 (redirige vers `/fr` ou `/en`).
 ## Méthode
 
 Le repo suit la méthode décrite dans `CLAUDE.md` : contexte versionné dans `contexte/`,
-journal dans `docs/decisions.md`, et rituel pré-push `/ship` avant chaque push.
+journal dans `docs/decisions.md`, et rituel pré-push `/livrer` avant chaque push.

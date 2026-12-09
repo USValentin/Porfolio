@@ -5,9 +5,11 @@
 - ✅ Repo branché sur Vercel (https://valentinhassenforder.vercel.app) — reste le domaine `valentinhassenforder.fr`
 - ✅ PR `feat/accueil` mergée (PR #1)
 - ✅ PR `feat/detail-projet` mergée (PR #2)
-- Préciser l'année de début du freelance (ligne Rév. 06 du parcours, affichée « Auj. ») — le CV indique « nov. 2025 », à reporter si Valentin valide
+- ✅ Année de début du freelance : 2025 (Rév. 06 « 2025 — auj. »)
 - Clients anonymes pendant la création des fiches ; décider plus tard si on les nomme (projets publics) — UserShaker : clients nommés (Renault, Mercedes, Rubika), décidé le 14/10/2026
-- Étude de cas Dromo + CV : PR `feat/etude-dromo` ouverte — tester sur la preview Vercel, puis merger
+- ✅ Étude de cas Dromo + CV : PR #3 mergée
+- UserShaker au passé : PR `chore/fin-usershaker` ouverte — relire « À propos » et « Parcours » sur la preview Vercel, puis merger
+- CV PDF : vérifier qu'ils parlent aussi de UserShaker au passé (fin nov. 2025)
 - Dromo : nom et marque pas encore déposés (INPI) — page discrète, « Dromo » seulement en sous-titre (Valentin)
 - Rédiger les fiches « en construction » : cockpit, éclairage, démonstrateur auto, landing pages PME
 - Résultat de l'étude de cas UserShaker (section 04) + captures de l'app V2
@@ -64,3 +66,10 @@
 - Vérification : lint ✅, build ✅, `impeccable detect` : 0 alerte ; Playwright : bouton FR et EN en desktop + mobile, PDF servis en 200 `application/pdf`, téléchargement déclenché.
 - Branche : `feat/etude-dromo` → PR vers `main` (commit séparé de l'étude de cas Dromo)
 - Blocages : aucun — les PDF contiennent le numéro de portable, publication validée par Valentin.
+
+## 2026-12-09 — [Valentin] UserShaker au passé + rituel `/livrer`
+- Fait : Valentin a quitté UserShaker en novembre 2025, le site en parle désormais au passé (FR/EN) : index « 2024–25 », surtitre de l'étude de cas « 2024 — 2025 », bio « À propos » (co-fondé UserShaker jusqu'en novembre 2025, aujourd'hui Product Engineer freelance), parcours Rév. 05 « 2024 — 2025 » et Rév. 06 « 2025 — auj. » ; `contexte/projet.md` et `PRODUCT.md` alignés ; commande `/ship` renommée `/livrer` (CLAUDE.md, README).
+- Décisions + raison : toujours parler de UserShaker au passé (règle ajoutée dans `contexte/projet.md`) ; nom de commande en français, cohérent avec le reste du repo.
+- Vérification : lint ✅, build ✅ (17 pages statiques) ; changements de texte seulement → relecture visuelle sur la preview Vercel.
+- Branche : `chore/fin-usershaker` → PR vers `main`
+- Blocages : aucun

@@ -6,7 +6,7 @@
 > **chargés automatiquement** dans le contexte, sans rien avoir à demander.
 >
 > Méthode reprise du repo UserShaker, allégée pour un projet solo : pas de base de données,
-> pas de realtime, pas de collègue à synchroniser — mais le même rituel `/ship`.
+> pas de realtime, pas de collègue à synchroniser — mais le même rituel `/livrer`.
 
 ---
 
@@ -132,7 +132,7 @@ tasks/lessons.md         # Leçons apprises, auto-chargé
 - Blocages : aucun
 ```
 
-- Mis à jour **avant chaque push** (rituel `/ship`).
+- Mis à jour **avant chaque push** (rituel `/livrer`).
 - Un seul bloc `## À faire ensuite — agenda` en haut du fichier, mis à jour à chaque entrée.
 - Au-delà de ~40 Ko : promouvoir le durable vers `contexte/`, archiver le reste verbatim dans
   `docs/decisions/<année>-Q<n>.md`.
@@ -149,7 +149,7 @@ tasks/lessons.md         # Leçons apprises, auto-chargé
 
 ---
 
-## 7. Rituel pré-push `/ship`
+## 7. Rituel pré-push `/livrer`
 
 1. Entrée dans `docs/decisions.md` (+ agenda à jour).
 2. `contexte/` mis à jour si décision structurante.
@@ -157,4 +157,4 @@ tasks/lessons.md         # Leçons apprises, auto-chargé
 4. Commit incluant contexte et journal.
 5. Push, puis PR vers `main` (jamais de merge automatique).
 
-Détail : `.claude/commands/ship.md`.
+Détail : `.claude/commands/livrer.md`.

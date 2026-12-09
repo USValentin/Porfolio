@@ -17,7 +17,7 @@ Le portfolio de Valentin Hassenforder, Product Engineer (UX/UI & Next.js). Il do
 Un designer de formation (6 ans en UI/UX) qui code et livre seul, de la maquette Figma au code en production, avec une expérience rare de l'automobile (constructeurs, équipementiers, CES, VivaTech) et un SaaS B2B co-fondé et codé de bout en bout (UserShaker).
 
 ## Operating Context
-Valentin travaille principalement sur UserShaker : le site met en avant les missions courtes (1 à 5 jours) sans écarter les projets plus longs. Site bilingue FR/EN.
+Valentin a co-fondé UserShaker (2024 — novembre 2025) et en a codé le produit ; il est aujourd'hui Product Engineer freelance. Le site met en avant les missions courtes (1 à 5 jours) sans écarter les projets plus longs. Site bilingue FR/EN.
 
 ## Capabilities and Constraints
 - Formats courts affichés : landing page / site vitrine (3–5 j), maquette Figma (1–3 j), audit UX express (1–2 j), prototype de web app (quelques jours). Projets plus longs : temps partiel.

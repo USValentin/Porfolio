@@ -1,8 +1,8 @@
 # Projet — le pourquoi
 
 ## Ce que c'est
-Le portfolio de Valentin Hassenforder, Product Engineer (UX/UI & Next.js), co-fondateur de
-UserShaker. Site bilingue FR/EN, destiné à être servi sur `valentinhassenforder.fr`.
+Le portfolio de Valentin Hassenforder, Product Engineer freelance (UX/UI & Next.js),
+ex co-fondateur de UserShaker. Site bilingue FR/EN, destiné à être servi sur `valentinhassenforder.fr`.
 
 ## Pour qui
 1. **Petits clients freelance** (PME, commerces, restaurateurs, artisans) venus de Malt : ils
@@ -14,7 +14,7 @@ UserShaker. Site bilingue FR/EN, destiné à être servi sur `valentinhassenford
 Une prise de contact (email, LinkedIn, Malt). Chaque section sert ce but.
 
 ## Contraintes
-- Valentin travaille principalement sur UserShaker : le site met en avant les **missions courtes**
+- Valentin a quitté UserShaker en novembre 2025 (co-fondateur, il a codé le produit) ; il est aujourd'hui Product Engineer freelance. Toujours parler de UserShaker au passé. Le site met en avant les **missions courtes**
   (1 à 5 jours) sans écarter les projets plus longs.
 - Le site **est lui-même une preuve** : code propre, repo public, performance et accessibilité
   irréprochables.

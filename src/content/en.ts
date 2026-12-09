@@ -61,7 +61,7 @@ export const content: Content = {
       title: "UserShaker",
       client: "UserShaker",
       context: "B2B SaaS · co-founder",
-      year: "2024 —",
+      year: "2024–25",
       kind: "case",
       status: "ready",
       summary:
@@ -147,7 +147,7 @@ export const content: Content = {
   caseStudies: [
     {
       slug: "usershaker",
-      kicker: "No. 01 · B2B SaaS · 2024 — today",
+      kicker: "No. 01 · B2B SaaS · 2024 — 2025",
       image: "usershaker-kit",
       title: "UserShaker",
       lead: "A platform to store, structure and share usage data for phygital products. I designed and built it, from the no-code V1 to the Next.js V2.",
@@ -334,7 +334,7 @@ export const content: Content = {
   about: {
     label: "04 / About",
     statement: "Trained as a designer, now a Product Engineer.",
-    body: "Six years of UI/UX, first in agencies and work-study programmes, then in the automotive industry at epicnpoc, where I designed interfaces for car makers and demos shown at CES and VivaTech.\nToday, as co-founder of UserShaker, I design and code the product end to end.",
+    body: "Six years of UI/UX, first in agencies and work-study programmes, then in the automotive industry at epicnpoc, where I designed interfaces for car makers and demos shown at CES and VivaTech.\nI then co-founded UserShaker, a B2B SaaS whose product I designed and built end to end, until November 2025.\nToday, I work as a freelance Product Engineer.",
     toolsLabel: "Everyday tools",
     tools: ["Next.js", "React", "TypeScript", "Supabase", "Prisma", "Generative AI", "Figma", "Bubble.io"],
     offScreenLabel: "Off screen",
@@ -344,8 +344,8 @@ export const content: Content = {
       label: "05 / Revision history",
       columns: { rev: "Rev.", period: "Period", role: "Position", org: "Organisation" },
       items: [
-        { rev: "Rev. 06", period: "Now", role: "Product Engineer UX/UI, freelance", org: "Self-employed" },
-        { rev: "Rev. 05", period: "2024 — now", role: "Co-founder & Product Engineer", org: "UserShaker" },
+        { rev: "Rev. 06", period: "2025 — now", role: "Product Engineer UX/UI, freelance", org: "Self-employed" },
+        { rev: "Rev. 05", period: "2024 — 2025", role: "Co-founder & Product Engineer", org: "UserShaker" },
         { rev: "Rev. 04", period: "2022 — 2024", role: "UI Designer, work-study then full-time", org: "epicnpoc" },
         { rev: "Rev. 03", period: "2021 — 2022", role: "Web Designer, work-study", org: "Paris Beauté" },
         { rev: "Rev. 02", period: "2019 — 2021", role: "Assistant Web Designer, work-study", org: "Cyra-Lydo" },

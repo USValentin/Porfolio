@@ -61,7 +61,7 @@ export const content: Content = {
       title: "UserShaker",
       client: "UserShaker",
       context: "SaaS B2B · co-fondateur",
-      year: "2024 —",
+      year: "2024–25",
       kind: "case",
       status: "ready",
       summary:
@@ -148,7 +148,7 @@ export const content: Content = {
   caseStudies: [
     {
       slug: "usershaker",
-      kicker: "N° 01 · SaaS B2B · 2024 — aujourd'hui",
+      kicker: "N° 01 · SaaS B2B · 2024 — 2025",
       image: "usershaker-kit",
       title: "UserShaker",
       lead: "Une plateforme pour stocker, structurer et partager les données d'usage de produits phygitaux. Je l'ai conçue et codée, de la V1 no-code à la V2 en Next.js.",
@@ -335,7 +335,7 @@ export const content: Content = {
   about: {
     label: "04 / À propos",
     statement: "Designer de formation, devenu Product Engineer.",
-    body: "Six ans d'UI/UX, d'abord en agence et en alternance, puis dans l'automobile chez epicnpoc, où j'ai dessiné des interfaces pour des constructeurs et des démos présentées au CES et à VivaTech.\nAujourd'hui co-fondateur de UserShaker, je conçois et je code le produit de bout en bout.",
+    body: "Six ans d'UI/UX, d'abord en agence et en alternance, puis dans l'automobile chez epicnpoc, où j'ai dessiné des interfaces pour des constructeurs et des démos présentées au CES et à VivaTech.\nJ'ai ensuite co-fondé UserShaker, un SaaS B2B dont j'ai conçu et codé le produit de bout en bout, jusqu'en novembre 2025.\nAujourd'hui, je suis Product Engineer freelance.",
     toolsLabel: "Outils du quotidien",
     tools: ["Next.js", "React", "TypeScript", "Supabase", "Prisma", "IA générative", "Figma", "Bubble.io"],
     offScreenLabel: "Hors écran",
@@ -345,8 +345,8 @@ export const content: Content = {
       label: "05 / Historique des révisions",
       columns: { rev: "Rév.", period: "Période", role: "Poste", org: "Organisation" },
       items: [
-        { rev: "Rév. 06", period: "Auj.", role: "Product Engineer UX/UI, freelance", org: "Indépendant" },
-        { rev: "Rév. 05", period: "2024 — auj.", role: "Co-fondateur & Product Engineer", org: "UserShaker" },
+        { rev: "Rév. 06", period: "2025 — auj.", role: "Product Engineer UX/UI, freelance", org: "Indépendant" },
+        { rev: "Rév. 05", period: "2024 — 2025", role: "Co-fondateur & Product Engineer", org: "UserShaker" },
         { rev: "Rév. 04", period: "2022 — 2024", role: "UI Designer, alternance puis CDI", org: "epicnpoc" },
         { rev: "Rév. 03", period: "2021 — 2022", role: "Web Designer, alternance", org: "Paris Beauté" },
         { rev: "Rév. 02", period: "2019 — 2021", role: "Assistant Web Designer, alternance", org: "Cyra-Lydo" },
